@@ -26,7 +26,7 @@ Adresler: `https://dreamobserver.dev/siyer-atlasi/`, `https://dreamobserver.dev/
 3. **Yerler ve güven düzeyi:** Eski ve bugünkü adlar, orada geçen olaylar. Konum kesin, yaklaşık, tahmini ya da tartışmalı diye işaretlenir.
 4. **Kaynaklar:** Her aşamanın altında, dayandığı eserler yazar.
 
-**Sayılar:** 70 olay · 212 aşama · 120 yer · 9 dil
+**Sayılar:** 70 olay · 212 aşama · 120 yer · 24 dil
 
 **Sorular**
 - **İnternet gerekir mi?** Olayları ve açıklamaları okumak için gerekmez. Harita görüntüleri internetten gelir.
@@ -59,7 +59,7 @@ Adresler: `https://dreamobserver.dev/siyer-atlasi/`, `https://dreamobserver.dev/
 3. **Places and confidence:** Old and present-day names, and what happened there. Each location is marked as certain, approximate, estimated or disputed.
 4. **Sources:** The works each stage relies on are listed under it.
 
-**Numbers:** 70 events · 212 stages · 120 places · 9 languages
+**Numbers:** 70 events · 212 stages · 120 places · 24 languages
 
 **Questions**
 - **Do I need internet?** Not for reading the events and descriptions. Map images come from the internet.
