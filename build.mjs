@@ -35,7 +35,7 @@ function build() {
 }
 
 if (missing.length) console.warn(`Metni eksik uygulamalar: ${missing.join(', ')}`);
-if (missing.length && process.env.CF_PAGES) process.exit(1);
+if (missing.length && process.env.WORKERS_CI) process.exit(1);
 if (!process.argv.includes('--serve')) build();
 else {
   const again = () => spawnSync(process.execPath, [join(root, 'build.mjs')], { stdio: 'inherit' });
