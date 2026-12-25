@@ -23,6 +23,7 @@ Adresler: `https://dreamobserver.dev/islami-widget/`, `https://dreamobserver.dev
 2. **Kaynaklı kitaplık:** 179 âyet, 105 hadis ve 56 dua on iki konuda. Hadislerde kitap, numara ve sıhhat derecesi yazar; arama var.
 3. **Esmaül Hüsna:** 99 isim, kısa anlamları ve geçtikleri ya da ilgili âyetler.
 4. **Favori, hatırlatıcı, paylaşma:** Widget yalnız favorilerini gösterebilir. Seçtiğin saatte bildirim gelir. Beğendiğin metni görsel olarak paylaşırsın.
+5. **Yedekle ve geri yükle:** Favorilerini, hatırlatıcılarını ve ayarlarını tek dosyaya kaydedip yeni telefonunda geri yüklersin. Aynı dosya iPhone ve Android'de açılır.
 
 **Sayılar:** 340 âyet, hadis ve dua · 99 isim · 25 dil
 
@@ -40,9 +41,10 @@ Adresler: `https://dreamobserver.dev/islami-widget/`, `https://dreamobserver.dev
 **Gizlilik**
 - Hesap, reklam, analiz ve takip yok; hiçbir veri toplamayız.
 - Uygulama internete bağlanmaz.
-- İstenebilecek tek izin bildirimdir, o da yalnız hatırlatıcı eklersen.
+- İstenebilecek tek izin bildirimdir, o da yalnız hatırlatıcılar için.
 - Favoriler, hatırlatıcılar ve ayarlar yalnızca telefonda durur. Telefonun kendi yedeklemesi açıksa Apple veya Google hesabının yedeğine girebilir.
-- Uygulama kaldırılınca cihazdaki kayıtlar silinir. E-posta gönderilirse adres ve mesaj yalnızca yanıt için kullanılır.
+- Yedek dosyasını yalnızca sen oluşturursun ve nereye kaydedileceğine sen karar verirsin; dosya bize gönderilmez.
+- Uygulama kaldırılınca cihazdaki kayıtlar silinir; kaydettiğin yedek dosyalarını ayrıca silmen gerekir. E-posta gönderilirse adres ve mesaj yalnızca yanıt için kullanılır.
 
 ## English
 
@@ -57,6 +59,7 @@ Adresler: `https://dreamobserver.dev/islami-widget/`, `https://dreamobserver.dev
 2. **A library with sources:** 179 verses, 105 hadiths and 56 duas in twelve topics. Hadiths carry their book, number and grading, and you can search everything.
 3. **The Beautiful Names:** 99 names with short meanings and the verses where they appear or that relate to them.
 4. **Favourites, reminders, sharing:** A widget can show only your favourites. Notifications arrive at the times you choose. Share a text you like as an image.
+5. **Back up and restore:** Save your favourites, reminders and settings to one file and restore them on a new phone. The same file opens on iPhone and Android.
 
 **Numbers:** 340 verses, hadiths and duas · 99 names · 25 languages
 
@@ -74,6 +77,7 @@ Adresler: `https://dreamobserver.dev/islami-widget/`, `https://dreamobserver.dev
 **Privacy**
 - No account, ads, analytics or tracking. We collect no data.
 - The app does not connect to the internet.
-- The only permission it may ask for is notifications, and only when you add a reminder.
+- The only permission it may ask for is notifications, and only for reminders.
 - Favourites, reminders and settings stay on the phone. If the phone's own backup is on, they may be included in the Apple or Google account backup.
-- Removing the app deletes its data from the device. If you email us, your address and message are used only to reply.
+- Only you create a backup file, and you decide where it is saved; it is not sent to us.
+- Removing the app deletes its data from the device; backup files you saved must be deleted separately. If you email us, your address and message are used only to reply.
