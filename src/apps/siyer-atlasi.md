@@ -8,7 +8,7 @@ Görseller (iPhone 18 Pro Max, yayın derlemesi):
 - `tr-3.png`, `en-3.png`: Bir olayın sayfası (gece).
 - `simge.png`: 1024 x 1024 uygulama simgesi.
 
-Hiçbir karede uydu görüntüsü yok. `tr-1` ve `en-1` uygulamanın çizim haritasıdır; atıf karede görünür: © OpenStreetMap, OpenMapTiles, OpenFreeMap; kabartma Mapzen, AWS. Bütün yol görünsün diye harita uzaklaştırıldı. Uygulamada varsayılan altlık hâlâ Esri uydusudur ve hakkı çözülmedi (`siyer-atlasi/MAGAZA.md`, madde 1); siteye uydu görüntüsü konmamalı.
+Hiçbir karede uydu görüntüsü yok. `tr-1` ve `en-1` uygulamanın çizim haritasıdır; atıf karede görünür: © OpenStreetMap, OpenMapTiles, OpenFreeMap; kabartma Mapzen, AWS. Bütün yol görünsün diye harita uzaklaştırıldı. Uydu haritası 26 Aralık 2026'da uygulamadan kaldırıldı; tek altlık çizim haritadır.
 
 Adresler: `https://dreamobserver.dev/siyer-atlasi/`, `https://dreamobserver.dev/siyer-atlasi/privacy/`. İletişim: `info@dreamobserver.dev`. Uygulama henüz mağazalarda değil; mağaza bağlantısı yok.
 
@@ -40,7 +40,7 @@ Adresler: `https://dreamobserver.dev/siyer-atlasi/`, `https://dreamobserver.dev/
 
 **Gizlilik**
 - Hesap, reklam, analiz ve takip yok; hiçbir veri toplamayız.
-- Harita görüntüleri Esri, Amazon Web Services ve OpenFreeMap sunucularından gelir. Bu hizmetler IP adresini ve istenen harita bölümünü görebilir.
+- Harita görüntüleri Amazon Web Services ve OpenFreeMap sunucularından gelir. Bu hizmetler IP adresini ve istenen harita bölümünü görebilir.
 - Uygulama konumu kullanmaz, izin istemez.
 - Tema, dil ve harita ayarları yalnızca telefonda durur; iPhone yedeklemesi açıksa Apple hesabının yedeğine girebilir.
 - Uygulama kaldırılınca cihazdaki kayıtlar silinir. E-posta gönderilirse adres ve mesaj yalnızca yanıt için kullanılır.
@@ -73,7 +73,7 @@ Adresler: `https://dreamobserver.dev/siyer-atlasi/`, `https://dreamobserver.dev/
 
 **Privacy**
 - No account, ads, analytics or tracking. We collect no data.
-- Map images come from servers of Esri, Amazon Web Services and OpenFreeMap. These services can see your IP address and the part of the map requested.
+- Map images come from servers of Amazon Web Services and OpenFreeMap. These services can see your IP address and the part of the map requested.
 - The app does not use your location and asks for no permission.
 - Theme, language and map settings stay on the phone; if iPhone backup is on, they may be included in your Apple account backup.
 - Removing the app deletes its data from the device. If you email us, your address and message are used only to reply.

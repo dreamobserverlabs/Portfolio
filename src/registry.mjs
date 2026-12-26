@@ -11,7 +11,7 @@ export const registry = [
     tr: ['Harf bloklarıyla ders yolu', 'Renkli harf tablosu', 'Alıştırmalar'], en: ['The lesson path with letter blocks', 'The colourful letter table', 'Practice activities'] },
   { slug: 'abdussamed', ios: '', android: '', updated: '2026-12-25', bg: '#7B1529', fg: '#F6EDDB', mark: '#EDC27A',
     tr: ['Yılları gezdiren radyo kadranı', 'Sûrelere göre plaklar', 'Camilere ve dönemlere göre arşiv'], en: ['The radio dial that moves through the years', 'Records by surah', 'The archive by mosque and decade'] },
-  { slug: 'siyer-atlasi', ios: '', android: '', updated: '2026-12-25', bg: '#14231E', fg: '#F3EEE0', mark: '#D9B565',
+  { slug: 'siyer-atlasi', ios: '', android: '', updated: '2026-12-26', bg: '#14231E', fg: '#F3EEE0', mark: '#D9B565',
     tr: ['Hicret yolu harita üzerinde', 'Olayların zaman çizelgesi', 'Bedir gazvesinin aşamaları'], en: ['The Hijrah route on the map', 'The timeline of events', 'The stages of the Battle of Badr'] },
   { slug: 'kaza-takibi', ios: '', android: '', updated: '2026-12-25', bg: '#17566A', fg: '#FFFFFF', mark: '#FBC3A5',
     tr: ['Kaza kılındıkça dokunan seccade', 'İlerleme takvimi', 'Zikir sayacı'], en: ['The prayer rug that weaves itself with each prayer', 'The progress calendar', 'The dhikr counter'] },
